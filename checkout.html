@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="index.css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" href="img/fav-icon-new.png" />
+</head>
+<body>
+     <header>
+      <img src="img/logo-new.png" alt="" />
+      <div class="header-icons">
+      <i class="fas fa-shopping-cart" id="cartIcon"></i>
+    </div>
+    </header>
+
+    <div class="checkout-page">
+    <h1>Checkout</h1>
+    <p class="subtitle">Complete your purchase securely</p>
+
+    <div class="checkout-wrapper">
+
+      <div class="payment-panel">
+        <h2><i class="fas fa-credit-card"></i> Payment Details</h2>
+
+        <div class="payment-tabs">
+          <button class="tab-btn active" onclick="switchTab('card', this)">
+            <i class="fas fa-credit-card"></i> Card
+          </button>
+          <button class="tab-btn" onclick="switchTab('bank', this)">
+            <i class="fas fa-university"></i> Bank Transfer
+          </button>
+         
+        </div>
+
+        
+        <div class="payment-section active" id="section-card">
+          <div class="card-icons">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Visa_Inc._logo.svg/200px-Visa_Inc._logo.svg.png" alt="Visa">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/200px-Mastercard-logo.svg.png" alt="Mastercard">
+          </div>
+          <div class="form-group">
+            <label>Cardholder Name</label>
+            <input type="text" placeholder="Name" id="card-name">
+          </div>
+          <div class="form-group">
+            <label>Card Number</label>
+            <input type="text" placeholder="Card Number" id="card-number" maxlength="19">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Expiry Date</label>
+              <input type="text" placeholder="MM / YY" id="card-expiry" maxlength="7">
+            </div>
+            <div class="form-group">
+              <label>CVV</label>
+              <input type="text" placeholder="•••" id="card-cvv" maxlength="4">
+            </div>
+          </div>
+        </div>
+
+    
+        <div class="payment-section" id="section-bank">
+          <p style="color:#aaa; font-size:14px; margin-bottom:16px;">Transfer the exact amount to the account below, then click "Place Order".</p>
+          <div class="bank-info">
+            <p>Bank: <span>First Bank Nigeria</span></p>
+            <p>Account Name: <span>Luxury Goods Ltd</span></p>
+            <p>
+              Account Number: <span id="acc-num">1234567890</span>
+              <button class="copy-btn" onclick="copyAccNum()"><i class="fas fa-copy"></i> Copy</button>
+            </p>
+            <p style="margin-top:12px; color:#666; font-size:12px;">Use your name as the transfer narration.</p>
+          </div>
+        </div>
+
+
+        <button class="allbtn" onclick="placeOrder()">
+          <i class="fas fa-lock"></i> Place Order
+        </button>
+        <a href="cart.html" class="back-to-cart"><i class="fas fa-arrow-left"></i> Back to Cart</a>
+      </div>
+
+  
+      <div class="order-summary">
+        <h2><i class="fas fa-receipt"></i> Order Summary</h2>
+        <div class="summary-items" id="summary-items">
+          <p class="summary-empty">Your cart is empty.</p>
+        </div>
+        <div class="summary-totals">
+          <div class="summary-line"><span>Subtotal</span><span id="summary-subtotal">₦0.00</span></div>
+          <div class="summary-line"><span>Shipping</span><span>Free</span></div>
+          <div class="summary-line total"><span>Total</span><span id="summary-total">₦0.00</span></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="success-modal" id="successModal">
+    <div class="success-box">
+      <i class="fas fa-check-circle"></i>
+      <h2>Order Placed!</h2>
+      <p>Thank you for your purchase. We'll contact you shortly to confirm your order.</p>
+      <a href="index.html" class="allbtn">Back to Home</a>
+    </div>
+  </div>
+
+
+
+
+
+
+    <!-- <footer>
+  copyright &copy; 2026. All rights reserved.
+  <img src="img/hero photo.png" alt="">
+</footer> -->
+    <script src="index.js"></script>
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

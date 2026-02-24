@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <link rel="icon" href="img/fav-icon-new.png" />
+</head>
+<body>
+    <header>
+      <img src="img/logo-new.png" alt="" />
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html">Home</a>
+            </li>
+            <li><a href="accessories.html">Accessories</a></li>
+            <li><a href="about.html">About Us</a>
+                </li>
+        </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fas fa-search" id="searchIcon"></i>
+            <i class="fas fa-shopping-cart" id="cartIcon"></i>
+            </div>
+            </header>
+          <section>
+   <div class="product-grid">
+
+      <div class="product-card" onclick="openModal('modal1')">
+        <div class="product-img-wrap">
+          <img src="img/sample4.jpg" alt="Product 1">
+        </div>
+        <div class="product-info">
+          <h3>Brown Tuxedo</h3>
+          <p class="product-desc">100% brown leather shoes one of one limited edition.</p>
+          <div class="product-bottom">
+            <span class="price">#1,000,000.00</span>
+            <button class="allbtn cart-btn" data-id="1" data-name="Brown Tuxedo" data-price="1000000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="openModal('modal2')">
+        <div class="product-img-wrap">
+          <img src="img/product2.jpg" alt="Product 2">
+        </div>
+        <div class="product-info">
+          <h3>Male Brown Designer Bag</h3>
+          <p class="product-desc">100% genuine leather designer bag with gold hardware.</p>
+          <div class="product-bottom">
+            <span class="price">#500,000.00</span>
+            <button class="allbtn cart-btn" data-id="2" data-name="Male Brown Designer Bag" data-price="500000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="openModal('modal3')">
+        <div class="product-img-wrap">
+          <img src="img/female2.jpg" alt="Product 3">
+        </div>
+        <div class="product-info">
+          <h3>Female Loafers</h3>
+          <p class="product-desc">100% genuine leather female loafers with comfortable insole.</p>
+          <div class="product-bottom">
+            <span class="price">#255,000.00</span>
+            <button class="allbtn cart-btn" data-id="3" data-name="Female Loafers" data-price="255000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" onclick="openModal('modal4')">
+        <div class="product-img-wrap">
+          <img src="img/femalebag1.jpg" alt="Product 4">
+          <span class="badge">Popular</span>
+        </div>
+        <div class="product-info">
+          <h3>Female Designer Bag</h3>
+          <p class="product-desc">100% genuine leather female designer bag with gold hardware.</p>
+          <div class="product-bottom">
+            <span class="price">#444,000.00</span>
+            <button class="allbtn cart-btn" data-id="4" data-name="Female Designer Bag" data-price="444000" onclick="handleCartClick(event,this)">
+                <i class="fas fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+            </section>
+
+            <div class="modal" id="modal1">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal1')">&times;</button>
+    <img src="img/sample4.jpg" alt="Brown Tuxedo">
+    <div class="modal-details">
+      <h2>Brown Tuxedo</h2>
+      <p class="modal-desc">100% brown leather shoes one of one limited edition. A masterpiece crafted for the distinguished gentleman who demands nothing but the finest.</p>
+      <ul class="modal-specs">
+        <li><strong>Material:</strong> 100% Genuine Brown Leather</li>
+        <li><strong>Edition:</strong> Limited — One of One</li>
+        <li><strong>Sizes:</strong> 38, 39, 40, 41, 42, 43, 44</li>
+        <li><strong>Gender:</strong> Unisex</li>
+      </ul>
+      <div class="modal-bottom">
+        <span class="price">#100000000</span>
+        <!-- <button class="allbtn" id="modal-cart">Add to Cart</button> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="modal2">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal2')">&times;</button>
+    <img src="img/product2.jpg" alt="Male Brown Designer Bag">
+    <div class="modal-details">
+      <h2>Male Brown Designer Bag</h2>
+      <p class="modal-desc">100% genuine leather designer bag with gold hardware. Designed for the modern man who values style and functionality in equal measure.</p>
+      <ul class="modal-specs">
+        <li><strong>Material:</strong> 100% Genuine Leather</li>
+        <li><strong>Hardware:</strong> Gold Plated</li>
+        <li><strong>Dimensions:</strong> 40cm x 30cm x 15cm</li>
+        <li><strong>Gender:</strong> Male</li>
+      </ul>
+      <div class="modal-bottom">
+        <span class="price">#50000000</span>
+        <!-- <button class="allbtn" id="modal-cart">Add to Cart</button> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="modal3">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal3')">&times;</button>
+    <img src="img/female2.jpg" alt="Female Loafers">
+    <div class="modal-details">
+      <h2>Female Loafers</h2>
+      <p class="modal-desc">100% genuine leather female loafers with a comfortable insole. Elegant, effortless and built to last — perfect for any occasion.</p>
+      <ul class="modal-specs">
+        <li><strong>Material:</strong> 100% Genuine Leather</li>
+        <li><strong>Insole:</strong> Cushioned Comfort Insole</li>
+        <li><strong>Sizes:</strong> 36, 37, 38, 39, 40, 41</li>
+        <li><strong>Gender:</strong> Female</li>
+      </ul>
+      <div class="modal-bottom">
+        <span class="price">#25500000</span>
+        <!-- <button class="allbtn" id="modal-cart">Add to Cart</button> -->
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal" id="modal4">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal4')">&times;</button>
+    <img src="img/femalebag1.jpg" alt="Female Designer Bag">
+    <div class="modal-details">
+      <span class="badge">Popular</span>
+      <h2>Female Designer Bag</h2>
+      <p class="modal-desc">100% genuine leather female designer bag with gold hardware. A statement piece that blends luxury with everyday practicality.</p>
+      <ul class="modal-specs">
+        <li><strong>Material:</strong> 100% Genuine Leather</li>
+        <li><strong>Hardware:</strong> Gold Plated</li>
+        <li><strong>Dimensions:</strong> 35cm x 25cm x 12cm</li>
+        <li><strong>Gender:</strong> Female</li>
+      </ul>
+      <div class="modal-bottom">
+        <span class="price">#44400000</span>
+        <!-- <button class="allbtn" id="modal-cart">Add to Cart</button> -->
+      </div>
+    </div>
+  </div>
+</div>
+           <footer>
+  <ul class="footer-links">
+    <li><a href="#Shoes" class="footer-link">Shoes</a></li>
+    <li><a href="#Accessories" class="footer-link">Accessories</a></li>
+    <li><a href="#Bags" class="footer-link">Bags</a></li>
+    <li><a href="#Caps" class="footer-link">Caps</a></li>
+  
+  </ul>
+  
+  copyright &copy; 2026. All rights reserved.
+  <img src="img/hero photo.png" alt="">
+</footer>
+    <script src="index.js"></script>
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

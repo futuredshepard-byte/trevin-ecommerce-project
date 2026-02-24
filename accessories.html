@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessories</title>
+    <link rel="stylesheet" href="index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="icon" href="img/fav-icon-new.png" />
+  </head>
+  <body>
+    <header>
+      <img src="img/logo-new.png" alt="" />
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li><a href="about.html">About Us</a></li>
+          
+         <li><a href="product.html">Products ▾</a></li>
+
+            <ul class="dropdown-menu">
+              <li><a href="product.html#men">Men</a></li>
+              <li><a href="product.html#women">Women</a></li>
+          
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <i class="fas fa-search" id="searchIcon"></i>
+        <i class="fas fa-shopping-cart" id="cartIcon"></i>
+      </div>
+    </header>
+
+    <section class="product">
+                <h2 class="product-title">Accessories</h2>
+        <p>Discover our exclusive collection of accessories that elevate your style to new heights. From statement jewelry to elegant scarves, we have everything you need to complete your look.</p>
+        <div class="product-grid">
+
+
+
+       <div class="product-card" onclick="openModal('modal5')">
+        <div class="product-img-wrap">
+          <img src="img/product1.webp" alt="">
+        </div>
+        <div class="product-info">
+          <h3>Black & Brown leather bracelet</h3>
+          <p class="product-desc">100% genuine leather and beads bracelet.</p>
+          <div class="product-bottom">
+            <span class="price">#25,000.00</span>
+            <button class="allbtn cart-btn" data-id="5" data-name="Black & Brown leather bracelet" data-price="#25000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal" id="modal5">
+<div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal5')">&times;</button>
+    <img src="img/product1.webp" alt="Black & Brown leather bracelet">
+    <div class="modal-details">
+        <h2>Black & Brown leather bracelet</h2>
+        <p>100% genuine leather and beads bracelet.</p>
+        <span class="price">#25,000.00</span>
+        <button class="allbtn cart-btn" data-id="5" data-name="Black & Brown leather bracelet" data-price="#25000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+</div>
+</div>
+</div>
+    
+
+       <div class="product-card" onclick="openModal('modal6')">
+        <div class="product-img-wrap">
+          <img src="img/sample6.jpg" alt="">
+        </div>
+        <div class="product-info">
+          <h3>Three in one male bracelets</h3>
+          <p class="product-desc">Beautiful 3 in one male bracelets.</p>
+          <div class="product-bottom">
+            <span class="price">#75,000.00</span>
+            <button class="allbtn cart-btn" data-id="6" data-name="Three in one male bracelets" data-price="#75000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal" id="modal6">
+<div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal6')">&times;</button>
+    <img src="img/sample6.jpg" alt="Three in one male bracelets">
+    <div class="modal-details">
+        <h2>Black & Brown leather bracelet</h2>
+        <p>Three in one male bracelets</p>
+        <span class="price">#7500000</span>
+        <button class="allbtn cart-btn" data-id="6" data-name="Three in one male bracelets" data-price="25000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+</div>
+</div>
+</div>
+
+
+       <div class="product-card" onclick="openModal('modal7')">
+        <div class="product-img-wrap">
+          <img src="img/sample1.jpg" alt="">
+        </div>
+        <div class="product-info">
+          <h3>Casio Men Acessories</h3>
+          <p class="product-desc">Beautiful men casio accessories.</p>
+          <div class="product-bottom">
+            <span class="price">#800000.00</span>
+            <button class="allbtn cart-btn" data-id="7" data-name="Casio Men Acessories" data-price="800000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal" id="modal7">
+<div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal7')">&times;</button>
+    <img src="img/sample1.jpg" alt="Casio accessories">
+    <div class="modal-details">
+        <h2>Casio Men Acessories</h2>
+        <p>Casio Men Acessories</p>
+        <span class="price">#80000000</span>
+        <button class="allbtn cart-btn" data-id="7" data-name="Casio Men Acessories" data-price="80000000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+</div>
+</div>
+      </div>
+
+       <div class="product-card" onclick="openModal('modal8')">
+        <div class="product-img-wrap">
+          <img src="img/sample7.jpg" alt="">
+        </div>
+        <div class="product-info">
+          <h3>Men suit case and bag</h3>
+          <p class="product-desc">quality men suit case and bag.</p>
+          <div class="product-bottom">
+            <span class="price">#80000.00</span>
+            <button class="allbtn cart-btn" data-id="8" data-name="Men suit case and bag" data-price="80000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal" id="modal8">
+<div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal8')">&times;</button>
+    <img src="img/sample7.jpg" alt="Men suit case and bag">
+    <div class="modal-details">
+        <h2>Men suit case and bag</h2>
+        <p>Men suit case and bag</p>
+        <span class="price">#8000000</span>
+        <button class="allbtn cart-btn" data-id="8" data-name="Men suit case and bag" data-price="8000000" onclick="handleCartClick(event,this)"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+</div>
+</div>
+      </div>
+    </section>
+
+    <footer>
+      <ul class="footer-links">
+        <li><a href="#Shoes" class="footer-link">Shoes</a></li>
+        <li><a href="accessories.html" class="footer-link">Accessories</a></li>
+        <li><a href="#Bags" class="footer-link">Bags</a></li>
+        <li><a href="#Caps" class="footer-link">Caps</a></li>
+       
+      </ul>
+      copyright &copy; 2026. All rights reserved.
+       
+      <img src="img/hero photo.png" alt="" />
+    </footer>
+    <script src="index.js"></script>
+    <script src="product.js"></script>
+    <script src="cart.js"></script>
+  </body>
+</html>
