@@ -22,4 +22,38 @@ document.addEventListener('keydown', function(e) {
     }
 })
 
+document.addEventListener("DOMContentLoaded", () => {
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
 
+    const summaryItems = document.getElementById("summary-items");
+    const subtotalEl = document.getElementById("summary-subtotal");
+    const totalEl = document.getElementById("summary-total");
+
+    
+    if (cart.length === 0) {
+        return; 
+    }
+
+    summaryItems.innerHTML = "";
+
+    let subtotal = 0;
+
+    cart.forEach(item => {
+        const itemTotal = item.price * item.quantity;
+        subtotal += itemTotal;
+
+        const itemDiv = document.createElement("div");
+        itemDiv.classList.add("summary-line");
+
+        itemDiv.innerHTML = `
+            <span>${item.name} (x${item.quantity})</span>
+            <span>₦${itemTotal.toLocaleString()}</span>
+        `;
+
+        summaryItems.appendChild(itemDiv);
+    });
+
+    
+    subtotalEl.textContent = `₦${subtotal.toLocaleString()}`;
+    totalEl.textContent = `₦${subtotal.toLocaleString()}`; 
+});
